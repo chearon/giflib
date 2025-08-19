@@ -1,0 +1,6 @@
+.{
+    .name = .giflib,
+    .fingerprint = 0x7812c17c3a32a94d,
+    .version = "5.2.2",
+    .paths = .{""},
+}
