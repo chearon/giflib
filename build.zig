@@ -4,8 +4,9 @@ pub fn build(b: *std.Build) void {
     const target = b.standardTargetOptions(.{});
     const optimize = b.standardOptimizeOption(.{});
 
-    const giflib = b.addStaticLibrary(.{
+    const giflib = b.addLibrary(.{
       .name = "giflib",
+      .linkage = .static,
       .root_module = b.createModule(.{
         .target = target,
         .optimize = optimize,
